@@ -1,0 +1,14 @@
+{
+  "name": "chef-tycoon",
+  "version": "1.0.0",
+  "description": "Chef Tycoon 3D",
+  "author": "Mon Nom",
+  "main": "main.js",
+  "devDependencies": { "electron": "^31.0.0", "electron-builder": "^24.13.3" },
+  "build": {
+    "appId": "com.moi.cheftycoon",
+    "productName": "Chef Tycoon",
+    "files": ["index.html", "main.js"],
+    "win": { "target": "nsis" }
+  }
+}
